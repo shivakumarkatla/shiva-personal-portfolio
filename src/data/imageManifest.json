@@ -1,9 +1,16 @@
 {
+  "/images/profile-photo-light.png": {
+    "width": 1536,
+    "height": 2048,
+    "avif": "/images/optimized/profile-photo-light-480.avif 480w, /images/optimized/profile-photo-light-960.avif 960w, /images/optimized/profile-photo-light-1440.avif 1440w, /images/optimized/profile-photo-light-1536.avif 1536w",
+    "webp": "/images/optimized/profile-photo-light-480.webp 480w, /images/optimized/profile-photo-light-960.webp 960w, /images/optimized/profile-photo-light-1440.webp 1440w, /images/optimized/profile-photo-light-1536.webp 1536w",
+    "fallback": "/images/profile-photo-light.png"
+  },
   "/images/profile-photo.png": {
-    "width": 1086,
-    "height": 1448,
-    "avif": "/images/optimized/profile-photo-480.avif 480w, /images/optimized/profile-photo-960.avif 960w, /images/optimized/profile-photo-1086.avif 1086w",
-    "webp": "/images/optimized/profile-photo-480.webp 480w, /images/optimized/profile-photo-960.webp 960w, /images/optimized/profile-photo-1086.webp 1086w",
+    "width": 1536,
+    "height": 2048,
+    "avif": "/images/optimized/profile-photo-480.avif 480w, /images/optimized/profile-photo-960.avif 960w, /images/optimized/profile-photo-1440.avif 1440w, /images/optimized/profile-photo-1536.avif 1536w",
+    "webp": "/images/optimized/profile-photo-480.webp 480w, /images/optimized/profile-photo-960.webp 960w, /images/optimized/profile-photo-1440.webp 1440w, /images/optimized/profile-photo-1536.webp 1536w",
     "fallback": "/images/profile-photo.png"
   },
   "/images/projects/expense-tracker/add-expense.png": {

@@ -14,11 +14,22 @@
   box-shadow: var(--highlight), 0 30px 60px -40px rgb(0 0 0 / 60%);
 }
 
+.about-portrait__photo,
 .about-portrait__frame picture,
 .about-portrait__image {
   display: block;
   width: 100%;
   height: 100%;
+}
+
+/* Theme-specific photos: dark is the default, light shows under data-theme="light". */
+.about-portrait__photo--light,
+:root[data-theme="light"] .about-portrait__photo--dark {
+  display: none;
+}
+
+:root[data-theme="light"] .about-portrait__photo--light {
+  display: block;
 }
 
 .about-portrait__image {
